@@ -1,1 +1,0 @@
-# chatgptg-r
